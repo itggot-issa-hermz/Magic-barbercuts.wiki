@@ -15,3 +15,15 @@ I denna stil guiden så bestämde jag mig för att testa nått nytt och lägga t
 ## Länkar
 
 Jag har valt att låta ikonerna vara länkarna i denna sidan. Du ska använda ikonerna och länka dom till deras sida. Därför är det viktigt att välja ut ikoner så man förstår vad det är man trycker på och dit man vill komma fram till.
+
+## Font-Family / Rubrik
+
+Här har jag använt mig utav "San-serif" fonten, det ska du använda på all din text vart som helst. Rubriken ska vara överst i mitten av headern med "font-sizen" 50px.
+
+## Bilder
+
+Jag har valt att använda mig utav bildspel i min stilguide där jag använder mig utav flera bilder i en slideshow.
+
+## Färger 
+
+Bakgrundsbild har jag använt till min sida som ser ut så här: 
