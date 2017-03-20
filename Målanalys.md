@@ -1,10 +1,10 @@
-Welcome to the Magic-barbercuts wiki!
+Welcome to the Magic-barber wiki!
 
 #                                                  Målanalys
 
 ## Sammanfattning
 
-Företaget heter “Magic Barbercuts” och är en stor frisörsalong som ligger nära stan. Där kan du göra både online bokningar och även bokningar vid receptionen i frisörsalongen. Företaget tar även emot Drop-in kunder och tar betalt både via kort och kontanter. De erbjuder klippning, färgning, behandling och mycket mer. Företaget har även produkter som säljs, såsom vax till håret, schampo och andra behandlingsprodukter.  Företaget har även ett litet rum för barn som kan sitta och leka medans deras föräldrar t.ex klipper sig. Vilket gör det mer effektiv. Frisörsalongen har även specialiserade stolar för barn så frisör slipper böja sig ner varje gång han ska klippa barn. Salongen har öppet alla dagar förutom söndagar från 10:00-18:00.
+Företaget heter “Magic Barber” och är en stor frisörsalong som ligger nära stan. Där kan du göra både online bokningar och även bokningar vid receptionen i frisörsalongen. Företaget tar även emot Drop-in kunder och tar betalt både via kort och kontanter. De erbjuder klippning, färgning, behandling och mycket mer. Företaget har även produkter som säljs, såsom vax till håret, schampo och andra behandlingsprodukter.  Företaget har även ett litet rum för barn som kan sitta och leka medans deras föräldrar t.ex klipper sig. Vilket gör det mer effektiv. Frisörsalongen har även specialiserade stolar för barn så frisör slipper böja sig ner varje gång han ska klippa barn. Salongen har öppet alla dagar förutom söndagar från 10:00-18:00.
 
 ## Målgrupper
 
