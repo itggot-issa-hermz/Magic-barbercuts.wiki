@@ -28,6 +28,6 @@ Jag har valt att använda mig utav bildspel i min stilguide där jag använder m
 
 Bakgrundsbild har jag använt till min sida som ser ut så här: 
 
-Vid toppen har jag färgen med koden: 
+Vid toppen har jag färgen med koden: #546E7A (grå)
 
 Jag gillar mörka färger i min stilguide för att få en lugnande känsla, där du kan boka och kolla andra grejer i en lugn takt och där du känner mindre stress.
