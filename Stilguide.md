@@ -26,8 +26,14 @@ Jag har valt att använda mig utav bildspel i min stilguide där jag använder m
 
 ###  Färger 
 
-Bakgrundsbild har jag använt till min sida som ser ut så här: 
+Bakgrundsbild har jag använt till min sida som ser ut så här: ![](https://github.com/itggot-issa-hermz/Magic-barbercuts/blob/master/misc/background.jpg)
 
 Vid toppen har jag färgen med koden: #546E7A (grå)
 
+Vid kalender har jag lagt färgen rött på tider som är upptagna för att indikera att du inte kan välja den tiden vid denna dagen.
+
 Jag gillar mörka färger i min stilguide för att få en lugnande känsla, där du kan boka och kolla andra grejer i en lugn takt och där du känner mindre stress.
+
+### Kalender
+
+Kalendern ska inte vara så komplicerad, du ska kunna välja tiden du vill boka och när du har muspekaren över en tid ska en rektagnlig ruta komma fram och den ska ha runda hörn, alltså (border-radius: 5px;). När du trycker på en tid ska en liten ruta under kalender komma fram, där du skriver in dina uppgifter och vad det du vill göra hos frisören.
