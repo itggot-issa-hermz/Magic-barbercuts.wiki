@@ -10,7 +10,7 @@ Dessa ikoner används i toolbaren där du länkar till "Start" sidan, "Kontakta 
 
 ### Toolbars
 
-I denna stil guiden så bestämde jag mig för att testa nått nytt och lägga toolbaren längst åt vänster i "headern". Där kan man hitta ikonerna som är länkande ifall man trycker på dom till andra sidor.
+I denna stil guiden så bestämde jag mig för att testa nått nytt och lägga toolbaren längst åt vänster i "headern". Där kan man hitta ikonerna som är länkande ifall man trycker på dom till andra sidor. När man har muspekaren över en länk ska den då ha något som kallas för "hover" där en liten ruta runt länken kommer fram med en blå/grå färg över den. Samma med kalendern, när man ska välja en tid.
 
 ###  Länkar
 
